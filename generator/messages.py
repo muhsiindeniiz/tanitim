@@ -45,80 +45,62 @@ def dative(name):
 
 
 PROBLEM = {
-    'none': "Ama bir eksik var: Google'da \"{district} petshop\" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.",
-    'ig_only': "Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.",
-    'broken': "Ama bir şey dikkatimi çekti: {site_note}. Sizi araştıran müşteri bu hatayı görünce \"kapanmış mı?\" diye düşünüp başka yere gidebiliyor.",
-    'construction': "Ama bir şey dikkatimi çekti: {site_note}. Müşteri tarafında bu \"henüz hazır değiliz\" mesajı veriyor ve güveni zedeliyor.",
-    'marketplace': "Ama bir şey dikkatimi çekti: {site_note}. Yani sizi arayan müşteri doğrudan size değil, komisyon ödediğiniz platforma yönleniyor.",
+    'none': "Ama Google'da \"{district} petshop\" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.",
+    'ig_only': "Ama Google'da siteniz yerine sadece Instagram çıkıyor; adres, saat, ürün arayan müşteri orada kayboluyor.",
+    'broken': "Ama {site_note_l}. Müşteri bunu görünce \"kapanmış mı?\" diye düşünüyor.",
+    'construction': "Ama {site_note_l}. Bu, müşteriye \"hazır değiliz\" mesajı veriyor.",
+    'marketplace': "Ama {site_note_l}. Müşteri size değil, komisyon ödediğiniz platforma gidiyor.",
 }
+
+
+def lower_first(t):
+    t = t.strip().rstrip('.')
+    return t if t[:2].isupper() or t.startswith(('Google', 'Instagram')) else t[:1].lower() + t[1:]
 
 
 def petshop_message(b):
     url = f"{BASE}/{b['slug']}"
     hello = f"Merhaba {b['owner']} 👋" if b.get('owner') else "Merhaba 👋"
-    problem = PROBLEM[b['site_status']].format(district=b['district'], site_note=b['site_note'])
-    gal = "Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri" if b.get('ig') else "Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)"
-    return f"""{hello}
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. {"Google ve Instagram'daki " + b['name'] + " sayfalarınızı" if b.get('ig') else "Google'daki " + b['name'] + " sayfanızı"} inceledim: {b['hook']}. Bu gerçekten değerli bir itibar 👏
+    problem = PROBLEM[b['site_status']].format(district=b['district'], site_note_l=lower_first(b['site_note']))
+    return f"""{hello} Ben {SIGN}.
 
-{problem}
+{b['hook']} 👏 {problem}
 
-Bu yüzden *{b['name']} için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *{b['name']}* için özel bir site hazırladım, şu an yayında 👇
 {url}
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız ({b['rating']} ★, {b['reviews']} yorum), çalışma saatleri, harita ve yol tarifi
-✅ {gal}
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla ({domain_for(b['name'])}) yayına almak *tek seferlik {PRICE}*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. {domain_for(b['name'])}) yayına almanın bedeli *tek seferlik {PRICE}*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-{SIGN}"""
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏"""
 
 
 def followup(b, url):
-    return f"""Merhaba, {b['name']} için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+    return f"""Merhaba, {b['name']} sitesine bakabildiniz mi? 👇
 {url}
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂"""
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+{SIGN}"""
 
 
 R_PROBLEM = {
-    'yok': "Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.",
-    'sadece instagram': "Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'da menü aramak zahmetli; müşteri fiyatı ve menüyü hızlıca göremeyince vazgeçebiliyor.",
-    'sadece facebook': "Ama bir eksik var: Google'da web sitesi olarak eski bir Facebook sayfanız görünüyor. Müşteri güncel menü ve saatlere ulaşamıyor.",
+    'yok': "Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.",
+    'sadece instagram': "Ama Google'da siteniz yerine sadece Instagram çıkıyor; menü ve fiyat arayan müşteri vazgeçiyor.",
+    'sadece facebook': "Ama Google'da eski bir Facebook sayfanız çıkıyor; müşteri güncel menü ve saatlere ulaşamıyor.",
 }
 
 
 def restaurant_message(r):
     nm = re.sub(r'\s*\(.*?\)', '', r['name']).strip()
-    hello = "Merhaba 👋"
     status = r['website_status'] if r['website_status'] in R_PROBLEM else 'yok'
-    return f"""{hello}
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki {nm} sayfanızı inceledim: {str(r['rating']).replace('.', ',')} puan ve {r['reviews']} yorum, müşterileriniz sizi gerçekten seviyor 👏
+    return f"""Merhaba 👋 Ben {SIGN}.
 
-{R_PROBLEM[status]}
+Google'da {str(r['rating']).replace('.', ',')} puan ve {r['reviews']} yorumunuz var, müşterileriniz sizi seviyor 👏 {R_PROBLEM[status]}
 
-Bu yüzden *{nm} için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *{nm}* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla ({domain_for(nm)}) yayına almak *tek seferlik {PRICE}*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. {domain_for(nm)}) yayına almanın bedeli *tek seferlik {PRICE}*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-{SIGN}"""
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏"""
 
 
 def wa_link(phone, text):

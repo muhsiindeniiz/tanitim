@@ -14,34 +14,24 @@ Gönderim: CSV'deki `whatsapp_linki` sütununa tıklayınca mesaj hazır açıl�
 - Demo site: https://tanitim-tanitim-site.vercel.app/karinca-pet
 
 ```
-Merhaba Mahmut Bey 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Karınca Pet Market sayfalarınızı inceledim: İzmir içi aynı gün teslimat yapıyorsunuz ve yorumlarda en çok sıcakkanlılığınız övülüyor. Bu gerçekten değerli bir itibar 👏
+Merhaba Mahmut Bey 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Instagram profilinizdeki esnaf.pro/karinca bağlantısı şu an "Sayfa bulunamadı" hatası veriyor. Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
+İzmir içi aynı gün teslimat yapıyorsunuz ve yorumlarda en çok sıcakkanlılığınız övülüyor 👏 Ama Instagram profilinizdeki esnaf.pro/karinca bağlantısı şu an "Sayfa bulunamadı" hatası veriyor. Müşteri bunu görünce "kapanmış mı?" diye düşünüyor.
 
-Bu yüzden *Karınca Pet Market için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Karınca Pet Market* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/karinca-pet
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 111 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (karincapetmarket.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. karincapetmarket.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Karınca Pet Market için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Karınca Pet Market sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/karinca-pet
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -52,34 +42,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/jako-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Jako Pet Shop sayfalarınızı inceledim: Instagram'da 2.400'ü aşkın takipçiniz ve Getir/Yemeksepeti/Trendyol'da mağazanız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Karşıyaka petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+Instagram'da 2.400'ü aşkın takipçiniz ve Getir/Yemeksepeti/Trendyol'da mağazanız var 👏 Ama Google'da "Karşıyaka petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Jako Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Jako Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/jako-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 56 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (jakopetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. jakopetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Jako Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Jako Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/jako-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -90,34 +70,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/koylu-akvaryum
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Köylü Akvaryum Petshop sayfalarınızı inceledim: 391 Google yorumuyla Çiğli'nin en çok konuşulan petshop'larından birisiniz. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Çiğli petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+391 Google yorumuyla Çiğli'nin en çok konuşulan petshop'larından birisiniz 👏 Ama Google'da "Çiğli petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Köylü Akvaryum Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Köylü Akvaryum Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/koylu-akvaryum
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,3 ★, 391 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (koyluakvaryumpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. koyluakvaryumpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Köylü Akvaryum Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Köylü Akvaryum Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/koylu-akvaryum
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -128,34 +98,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/unsallar-petshop
 
 ```
-Merhaba Halil Bey 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Ünsallar Pet Shop sayfalarınızı inceledim: 200 Google yorumunuz var ve gece yarısına kadar Alo Mama hizmeti veriyorsunuz. Bu gerçekten değerli bir itibar 👏
+Merhaba Halil Bey 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Instagram profilinizde yazan www.unsallarpetshop.com adresi şu an açılmıyor (alan adı çalışmıyor). Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
+200 Google yorumunuz var ve gece yarısına kadar Alo Mama hizmeti veriyorsunuz 👏 Ama Instagram profilinizde yazan www.unsallarpetshop.com adresi şu an açılmıyor (alan adı çalışmıyor). Müşteri bunu görünce "kapanmış mı?" diye düşünüyor.
 
-Bu yüzden *Ünsallar Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Ünsallar Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/unsallar-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,5 ★, 200 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (unsallarpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. unsallarpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Ünsallar Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Ünsallar Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/unsallar-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -166,34 +126,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/elif-akvaryum
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Elif Akvaryum Pet Shop sayfalarınızı inceledim: 184 yorum ve 4,8 puanla İzmir'de akvaryum ve hamster denince akla gelen yerlerdensiniz. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Instagram profilinizdeki elif-akvaryum-pet-shop.business.site adresi artık açılmıyor (Google bu site hizmetini kapattı, sayfa 404 veriyor). Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
+184 yorum ve 4,8 puanla İzmir'de akvaryum ve hamster denince akla gelen yerlerdensiniz 👏 Ama Instagram profilinizdeki elif-akvaryum-pet-shop.business.site adresi artık açılmıyor (Google bu site hizmetini kapattı, sayfa 404 veriyor). Müşteri bunu görünce "kapanmış mı?" diye düşünüyor.
 
-Bu yüzden *Elif Akvaryum Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Elif Akvaryum Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/elif-akvaryum
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 184 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (elifakvaryumpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. elifakvaryumpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Elif Akvaryum Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Elif Akvaryum Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/elif-akvaryum
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -204,34 +154,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/anka-petshop
 
 ```
-Merhaba Aşkın Bey 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Anka Petshop sayfalarınızı inceledim: 2008'den beri hizmet veriyorsunuz ve 172 yorumda 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba Aşkın Bey 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: ankapetshop.com adresiniz uzun süredir "Hazırlanıyoruz" sayfasında duruyor. Müşteri tarafında bu "henüz hazır değiliz" mesajı veriyor ve güveni zedeliyor.
+2008'den beri hizmet veriyorsunuz ve 172 yorumda 4,8 puanınız var 👏 Ama ankapetshop.com adresiniz uzun süredir "Hazırlanıyoruz" sayfasında duruyor. Bu, müşteriye "hazır değiliz" mesajı veriyor.
 
-Bu yüzden *Anka Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Anka Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/anka-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 172 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (ankapetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. ankapetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Anka Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Anka Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/anka-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -242,34 +182,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/tarcin-pet
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Tarçın Pet Kuaför & Petshop sayfalarınızı inceledim: 151 yorumda 4,7 puanınız var; müşterileriniz köpeklerinin sizde korkmadığını yazıyor. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Google'da web sitesi olarak yalnızca bir sipariş botu sayfası görünüyor. Yani sizi arayan müşteri doğrudan size değil, komisyon ödediğiniz platforma yönleniyor.
+151 yorumda 4,7 puanınız var; müşterileriniz köpeklerinin sizde korkmadığını yazıyor 👏 Ama Google'da web sitesi olarak yalnızca bir sipariş botu sayfası görünüyor. Müşteri size değil, komisyon ödediğiniz platforma gidiyor.
 
-Bu yüzden *Tarçın Pet Kuaför & Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Tarçın Pet Kuaför & Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/tarcin-pet
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 151 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (tarcinpetkuaforpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. tarcinpetkuaforpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Tarçın Pet Kuaför & Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Tarçın Pet Kuaför & Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/tarcin-pet
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -280,34 +210,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/cizmeli-kedi
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Çizmeli Kedi Petshop sayfalarınızı inceledim: 130 yorumda 4,8 puanınız var ve evlere ücretsiz servis veriyorsunuz. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
+130 yorumda 4,8 puanınız var ve evlere ücretsiz servis veriyorsunuz 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; adres, saat, ürün arayan müşteri orada kayboluyor.
 
-Bu yüzden *Çizmeli Kedi Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Çizmeli Kedi Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/cizmeli-kedi
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 130 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (cizmelikedipetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. cizmelikedipetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Çizmeli Kedi Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Çizmeli Kedi Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/cizmeli-kedi
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -318,34 +238,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/cadde-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Cadde Petshop sayfanızı inceledim: 112 yorumda 4,6 puanınız var ve yorumlarda temizliğiniz öne çıkıyor. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Karşıyaka petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+112 yorumda 4,6 puanınız var ve yorumlarda temizliğiniz öne çıkıyor 👏 Ama Google'da "Karşıyaka petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Cadde Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Cadde Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/cadde-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,6 ★, 112 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (caddepetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. caddepetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Cadde Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Cadde Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/cadde-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -356,34 +266,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/izmir-petshop-yem
 
 ```
-Merhaba Süleyman Bey 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki İzmir Petshop & Yem sayfalarınızı inceledim: Instagram'da 2.279 takipçiniz, Google'da 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba Süleyman Bey 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
+Instagram'da 2.279 takipçiniz, Google'da 4,8 puanınız var 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; adres, saat, ürün arayan müşteri orada kayboluyor.
 
-Bu yüzden *İzmir Petshop & Yem için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *İzmir Petshop & Yem* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/izmir-petshop-yem
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 104 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (izmirpetshopyem.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. izmirpetshopyem.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, İzmir Petshop & Yem için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, İzmir Petshop & Yem sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/izmir-petshop-yem
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -394,34 +294,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/elada-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Elada Petshop sayfalarınızı inceledim: Alaybey'de 87 yorumda 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Instagram profilinizdeki www.eladapetshop.com adresi şu an "yapım aşamasında" sayfası gösteriyor. Müşteri tarafında bu "henüz hazır değiliz" mesajı veriyor ve güveni zedeliyor.
+Alaybey'de 87 yorumda 4,8 puanınız var 👏 Ama Instagram profilinizdeki www.eladapetshop.com adresi şu an "yapım aşamasında" sayfası gösteriyor. Bu, müşteriye "hazır değiliz" mesajı veriyor.
 
-Bu yüzden *Elada Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Elada Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/elada-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 87 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (eladapetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. eladapetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Elada Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Elada Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/elada-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -432,34 +322,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/german-petshop
 
 ```
-Merhaba Kenan Bey 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki German Pet Shop & Akvaryum sayfalarınızı inceledim: Instagram'da 11.900 takipçiniz ve iki şubeniz var. Bu gerçekten değerli bir itibar 👏
+Merhaba Kenan Bey 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Google'da web sitesi olarak yalnızca Trendyol mağazanız görünüyor. Yani sizi arayan müşteri doğrudan size değil, komisyon ödediğiniz platforma yönleniyor.
+Instagram'da 11.900 takipçiniz ve iki şubeniz var 👏 Ama Google'da web sitesi olarak yalnızca Trendyol mağazanız görünüyor. Müşteri size değil, komisyon ödediğiniz platforma gidiyor.
 
-Bu yüzden *German Pet Shop & Akvaryum için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *German Pet Shop & Akvaryum* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/german-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 83 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (germanpetshopakvaryum.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. germanpetshopakvaryum.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, German Pet Shop & Akvaryum için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, German Pet Shop & Akvaryum sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/german-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -470,34 +350,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/nuhun-gemisi
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Nuhun Gemisi Petshop sayfalarınızı inceledim: 80 yorumda 4,9 puanla Alsancak'ın en yüksek puanlı petshop'larındansınız. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Konak petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+80 yorumda 4,9 puanla Alsancak'ın en yüksek puanlı petshop'larındansınız 👏 Ama Google'da "Konak petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Nuhun Gemisi Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Nuhun Gemisi Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/nuhun-gemisi
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,9 ★, 80 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (nuhungemisipetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. nuhungemisipetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Nuhun Gemisi Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Nuhun Gemisi Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/nuhun-gemisi
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -508,34 +378,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/cigli-vet-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Çiğli Vet Petshop sayfanızı inceledim: 77 yorumda müşterileriniz uygun fiyatınızı ve hızlı kargonuzu övüyor. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Google'da görünen web siteniz (ucuzlatansite.com) şu an açılmıyor; alan adı çalışmıyor. Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
+77 yorumda müşterileriniz uygun fiyatınızı ve hızlı kargonuzu övüyor 👏 Ama Google'da görünen web siteniz (ucuzlatansite.com) şu an açılmıyor; alan adı çalışmıyor. Müşteri bunu görünce "kapanmış mı?" diye düşünüyor.
 
-Bu yüzden *Çiğli Vet Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Çiğli Vet Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/cigli-vet-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,4 ★, 77 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (ciglivetpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. ciglivetpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Çiğli Vet Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Çiğli Vet Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/cigli-vet-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -546,34 +406,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/sans-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Şans Pet Shop sayfalarınızı inceledim: Yorumlarda size "esnaf gibi esnaf" deniyor. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Buca petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+Yorumlarda size "esnaf gibi esnaf" deniyor 👏 Ama Google'da "Buca petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Şans Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Şans Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/sans-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,6 ★, 71 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (sanspetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. sanspetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Şans Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Şans Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/sans-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -584,34 +434,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/asvaryum-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Asvaryum Pet Shop sayfalarınızı inceledim: Instagram'da 4.583 takipçiniz var ve Türkiye'nin her yerine canlı gönderiyorsunuz. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Gaziemir petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+Instagram'da 4.583 takipçiniz var ve Türkiye'nin her yerine canlı gönderiyorsunuz 👏 Ama Google'da "Gaziemir petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Asvaryum Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Asvaryum Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/asvaryum-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,9 ★, 71 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (asvaryumpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. asvaryumpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Asvaryum Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Asvaryum Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/asvaryum-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -622,34 +462,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/yildiz-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Yıldız Petshop sayfalarınızı inceledim: 71 yorumda 4,7 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Çiğli petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+71 yorumda 4,7 puanınız var 👏 Ama Google'da "Çiğli petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Yıldız Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Yıldız Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/yildiz-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 71 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (yildizpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. yildizpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Yıldız Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Yıldız Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/yildiz-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -660,34 +490,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/petrick-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Buca Petrick Pet Shop & Pet Kuaför sayfalarınızı inceledim: Instagram'da 1.685 takipçiniz var ve kuaför yorumlarınız çok güçlü. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
+Instagram'da 1.685 takipçiniz var ve kuaför yorumlarınız çok güçlü 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; adres, saat, ürün arayan müşteri orada kayboluyor.
 
-Bu yüzden *Buca Petrick Pet Shop & Pet Kuaför için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Buca Petrick Pet Shop & Pet Kuaför* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/petrick-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,6 ★, 69 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (bucapetrickpetshoppetkuafor.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. bucapetrickpetshoppetkuafor.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Buca Petrick Pet Shop & Pet Kuaför için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Buca Petrick Pet Shop & Pet Kuaför sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/petrick-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -698,34 +518,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/alican-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Ali Can Pet Shop sayfalarınızı inceledim: 56 yorumda 4,7 puanınız var ve müşterileriniz satış değil doğru tavsiye aldıklarını yazıyor. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
+56 yorumda 4,7 puanınız var ve müşterileriniz satış değil doğru tavsiye aldıklarını yazıyor 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; adres, saat, ürün arayan müşteri orada kayboluyor.
 
-Bu yüzden *Ali Can Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Ali Can Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/alican-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 56 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (alicanpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. alicanpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Ali Can Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Ali Can Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/alican-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -736,34 +546,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/pasa-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Paşa Pet Shop sayfanızı inceledim: Pınarbaşı'nda 55 yorumda 4,7 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+Pınarbaşı'nda 55 yorumda 4,7 puanınız var 👏 Ama Google'da "Bornova petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Paşa Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Paşa Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/pasa-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 55 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (pasapetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. pasapetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Paşa Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Paşa Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/pasa-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -774,34 +574,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/uras-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Uras Petshop sayfanızı inceledim: 53 yorumda 4,7 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+53 yorumda 4,7 puanınız var 👏 Ama Google'da "Bornova petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Uras Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Uras Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/uras-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 53 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (uraspetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. uraspetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Uras Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Uras Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/uras-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -812,34 +602,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/lina-petshop
 
 ```
-Merhaba Ceren Hanım 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Lina Petshop & Kuaför sayfalarınızı inceledim: Bornova'da iki şubeniz ve 4,9 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba Ceren Hanım 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+Bornova'da iki şubeniz ve 4,9 puanınız var 👏 Ama Google'da "Bornova petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Lina Petshop & Kuaför için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Lina Petshop & Kuaför* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/lina-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,9 ★, 51 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (linapetshopkuafor.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. linapetshopkuafor.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Lina Petshop & Kuaför için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Lina Petshop & Kuaför sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/lina-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -850,34 +630,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/maya-petshop
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Maya Pet Shop & Pet Kuaför sayfanızı inceledim: Müşterileriniz İzmir'de bulamadıkları mamaları sizde bulduklarını yazıyor. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+Müşterileriniz İzmir'de bulamadıkları mamaları sizde bulduklarını yazıyor 👏 Ama Google'da "Bornova petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Maya Pet Shop & Pet Kuaför için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Maya Pet Shop & Pet Kuaför* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/maya-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 49 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (mayapetshoppetkuafor.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. mayapetshoppetkuafor.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Maya Pet Shop & Pet Kuaför için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Maya Pet Shop & Pet Kuaför sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/maya-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -888,34 +658,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/golden-petshop
 
 ```
-Merhaba Sercan Bey 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Golden Pet Shop sayfalarınızı inceledim: 30 dakika sipariş garantisi veriyorsunuz ve müşterileriniz Sercan Bey'in tavsiyelerine güveniyor. Bu gerçekten değerli bir itibar 👏
+Merhaba Sercan Bey 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Konak petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+30 dakika sipariş garantisi veriyorsunuz ve müşterileriniz Sercan Bey'in tavsiyelerine güveniyor 👏 Ama Google'da "Konak petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Golden Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Golden Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/golden-petshop
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,7 ★, 46 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (goldenpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. goldenpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Golden Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Golden Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/golden-petshop
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -926,34 +686,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/izmirpups
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki İzmirPups Petshop sayfanızı inceledim: 40 yorumda 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
+40 yorumda 4,8 puanınız var 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; adres, saat, ürün arayan müşteri orada kayboluyor.
 
-Bu yüzden *İzmirPups Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *İzmirPups Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/izmirpups
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 40 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (izmirpupspetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. izmirpupspetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, İzmirPups Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, İzmirPups Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/izmirpups
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -964,34 +714,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/pati-masali
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Pati Masalı Petshop sayfanızı inceledim: 40 yorumun tamamında 5,0 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Google'daki web sitesi bağlantınız kaldırılmış bir Instagram hesabına (alaybeypetshop) gidiyor; tıklayan müşteri "Profil kullanılamıyor" sayfası görüyor. Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
+40 yorumun tamamında 5,0 puanınız var 👏 Ama Google'daki web sitesi bağlantınız kaldırılmış bir Instagram hesabına (alaybeypetshop) gidiyor; tıklayan müşteri "Profil kullanılamıyor" sayfası görüyor. Müşteri bunu görünce "kapanmış mı?" diye düşünüyor.
 
-Bu yüzden *Pati Masalı Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Pati Masalı Petshop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/pati-masali
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (5,0 ★, 40 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (patimasalipetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. patimasalipetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Pati Masalı Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Pati Masalı Petshop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/pati-masali
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -1002,34 +742,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/guven-akvaryum
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Güven Akvaryum Pet Shop sayfanızı inceledim: 40 yorumda 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da "Karabağlar petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
+40 yorumda 4,8 puanınız var 👏 Ama Google'da "Karabağlar petshop" arayan müşteri tıklayacak bir site bulamayınca rakibe gidiyor.
 
-Bu yüzden *Güven Akvaryum Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Güven Akvaryum Pet Shop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/guven-akvaryum
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 40 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (guvenakvaryumpetshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. guvenakvaryumpetshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Güven Akvaryum Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Güven Akvaryum Pet Shop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/guven-akvaryum
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -1042,34 +772,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 > ⚠️ Sabit hat: WhatsApp'ı olmayabilir, önce arayıp WhatsApp numarası sorun.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'daki Duru Pet Market sayfalarınızı inceledim: Instagram'da 1.633 takipçiniz ve 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: Google'da ve Instagram'da yazan www.durupetmarket.com adresi şu an açılmıyor (alan adı çalışmıyor). Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
+Instagram'da 1.633 takipçiniz ve 4,8 puanınız var 👏 Ama Google'da ve Instagram'da yazan www.durupetmarket.com adresi şu an açılmıyor (alan adı çalışmıyor). Müşteri bunu görünce "kapanmış mı?" diye düşünüyor.
 
-Bu yüzden *Duru Pet Market için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Duru Pet Market* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/duru-pet-market
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 62 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Instagram fotoğraflarınız ve logonuzla hazırlanmış galeri
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (durupetmarket.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. durupetmarket.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Duru Pet Market için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Duru Pet Market sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/duru-pet-market
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 ---
@@ -1080,34 +800,24 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 - Demo site: https://tanitim-tanitim-site.vercel.app/rainbow35
 
 ```
-Merhaba Yasemin Hanım 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Rainbow35 PetShop sayfanızı inceledim: 25 yorumda 4,8 puanınız var. Bu gerçekten değerli bir itibar 👏
+Merhaba Yasemin Hanım 👋 Ben Muhsin Deniz.
 
-Ama bir şey dikkatimi çekti: rainbow35.com adresiniz şu an "Coming Soon" (çok yakında) sayfasında duruyor. Müşteri tarafında bu "henüz hazır değiliz" mesajı veriyor ve güveni zedeliyor.
+25 yorumda 4,8 puanınız var 👏 Ama rainbow35.com adresiniz şu an "Coming Soon" (çok yakında) sayfasında duruyor. Bu, müşteriye "hazır değiliz" mesajı veriyor.
 
-Bu yüzden *Rainbow35 PetShop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Rainbow35 PetShop* için özel bir site hazırladım, şu an yayında 👇
 https://tanitim-tanitim-site.vercel.app/rainbow35
 
-✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
-✅ Google puanınız (4,8 ★, 25 yorum), çalışma saatleri, harita ve yol tarifi
-✅ Mağazanızın fotoğraflarıyla galeri (dilediğiniz fotoğrafları ekleriz)
-✅ Telefonda hızlı açılan, şık bir tasarım
+Kendi alan adınızla (rainbow35petshop.com) yayına almak *tek seferlik 17.000 TL*. Ayda 2.000 TL alışveriş yapan tek bir yeni düzenli müşteri, yılda 24.000 TL ciro demek.
 
-Kendi alan adınızla (örn. rainbow35petshop.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bir* düzenli müşteri, yılda 24.000 TL ciro demek. Site, getireceği ilk düzenli müşteriyle kendini çıkarır; sonrası yıllarca 7/24 sizin için çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz renk, yazı, fotoğraf ne isterseniz birlikte düzenleyip hemen yayına alalım 🐾
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 **Takip mesajı (2–3 gün sonra):**
 ```
-Merhaba, Rainbow35 PetShop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
+Merhaba, Rainbow35 PetShop sitesine bakabildiniz mi? 👇
 https://tanitim-tanitim-site.vercel.app/rainbow35
-Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
+Renk, fotoğraf, yazı; ne isterseniz ücretsiz değiştiririm. Kısa bir sesli mesaj da yeter 🙂
+Muhsin Deniz
 ```
 
 
@@ -1122,27 +832,16 @@ Bu işletmelerin demo siteleri henüz hazır değil; mesajdaki [SİTE LİNKİ] y
 - Not: 17 yıllık Karşıyaka Çarşı esnaf lokantası; Ege ve Girit ev yemekleri, günde 60+ çeşit, 'az az çok çeşit' konsepti, Ege otları.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Cibez Ege Yemekleri sayfanızı inceledim: 4,3 puan ve 784 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,3 puan ve 784 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Cibez Ege Yemekleri için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Cibez Ege Yemekleri* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (cibezegeyemekleri.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. cibezegeyemekleri.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1152,27 +851,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Ev yemekleri, etli ve zeytinyağlılar, bowl salatalar, vegan yemekler ve tatlılar; Maps'te web sitesi yerine Instagram linki var.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Naturelevyemekleri sayfanızı inceledim: 4,7 puan ve 213 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'da menü aramak zahmetli; müşteri fiyatı ve menüyü hızlıca göremeyince vazgeçebiliyor.
+Google'da 4,7 puan ve 213 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; menü ve fiyat arayan müşteri vazgeçiyor.
 
-Bu yüzden *Naturelevyemekleri için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Naturelevyemekleri* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (naturelevyemekleri.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. naturelevyemekleri.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1182,27 +870,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Mavişehir/Yalı'da mahalle kebapçısı, 'müşterilerimizle büyük bir aile' vurgusu; Instagram'da dükkan yenileme paylaşımları var (~3B takipçi).
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Kebapçım Ali sayfanızı inceledim: 4,6 puan ve 330 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,6 puan ve 330 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Kebapçım Ali için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Kebapçım Ali* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (kebapcimali.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. kebapcimali.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1212,27 +889,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Orijinal Adana ve Diyarbakır meze sofrası; her gün 02:30'a kadar açık. Instagram kesin değil (alternatif: @byhalilusta).
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki by halil & Selçuk usta sayfanızı inceledim: 4,6 puan ve 271 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,6 puan ve 271 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *by halil & Selçuk usta için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *by halil & Selçuk usta* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (byhalilselcukusta.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. byhalilselcukusta.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1242,27 +908,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Bahariye'de günlük taze balık restoranı; Instagram'da ~8,6B takipçi, aktif sosyal medya.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki İzmir Balık sayfanızı inceledim: 4,7 puan ve 184 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,7 puan ve 184 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *İzmir Balık için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *İzmir Balık* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (izmirbalik.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. izmirbalik.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1272,27 +927,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Egemenlik'te samimi kebapçı; kebap ve lahmacun, yorumlarda Adana ve mercimek çorbası öne çıkıyor.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Ezo kebap sayfanızı inceledim: 4,2 puan ve 328 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,2 puan ve 328 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Ezo kebap için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Ezo kebap* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (ezokebap.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. ezokebap.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1302,27 +946,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Özkanlar pazar yeri yakını Ödemiş köftesi; 'Köfteci Dayı' adıyla Buca/Gaziemir'de de şubeler var (küçük yerel marka), IG hesabı Park Bornova şubesine ait olabilir.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Ödemiş Köftecisi Köfteci Dayı sayfanızı inceledim: 4,7 puan ve 261 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,7 puan ve 261 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Ödemiş Köftecisi Köfteci Dayı için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Ödemiş Köftecisi Köfteci Dayı* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (odemiskoftecisikoftecidayi.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. odemiskoftecisikoftecidayi.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1332,27 +965,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Bayraklı iş merkezleri bölgesinde ocakbaşı-meyhane; usta ızgara ve eğlenceli akşamlar, 02:00'ye kadar açık; site yerine Instagram linki.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Etçim Ocakbaşı sayfanızı inceledim: 4,3 puan ve 565 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'da menü aramak zahmetli; müşteri fiyatı ve menüyü hızlıca göremeyince vazgeçebiliyor.
+Google'da 4,3 puan ve 565 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; menü ve fiyat arayan müşteri vazgeçiyor.
 
-Bu yüzden *Etçim Ocakbaşı için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Etçim Ocakbaşı* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (etcimocakbasi.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. etcimocakbasi.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1362,27 +984,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Bayraklı plazalar bölgesinde sabah 06:00'da açılan hafta içi ev yemekleri lokantası (öğle yemeği / ofis müşterisi).
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Enfes Mutfak Ev Yemekleri sayfanızı inceledim: 4,8 puan ve 150 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'da menü aramak zahmetli; müşteri fiyatı ve menüyü hızlıca göremeyince vazgeçebiliyor.
+Google'da 4,8 puan ve 150 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama Google'da siteniz yerine sadece Instagram çıkıyor; menü ve fiyat arayan müşteri vazgeçiyor.
 
-Bu yüzden *Enfes Mutfak Ev Yemekleri için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Enfes Mutfak Ev Yemekleri* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (enfesmutfakevyemekleri.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. enfesmutfakevyemekleri.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1392,27 +1003,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Kuruçeşme'de ev yemekleri + ızgara + kahvaltı; Maps'te web sitesi olarak eski bir Facebook sayfası görünüyor.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Zümrüd-ü Anka Ev Yemekleri ve Izgara sayfanızı inceledim: 4,5 puan ve 74 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da web sitesi olarak eski bir Facebook sayfanız görünüyor. Müşteri güncel menü ve saatlere ulaşamıyor.
+Google'da 4,5 puan ve 74 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama Google'da eski bir Facebook sayfanız çıkıyor; müşteri güncel menü ve saatlere ulaşamıyor.
 
-Bu yüzden *Zümrüd-ü Anka Ev Yemekleri ve Izgara için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Zümrüd-ü Anka Ev Yemekleri ve Izgara* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (zumruduankaevyemekleriveizgara.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. zumruduankaevyemekleriveizgara.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1422,27 +1022,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: 1995'ten beri aile işletmesi; 'çeyrek asırdır ev sıcaklığı' vurgusu, köklü mahalle lokantası (hikâye anlatan site için ideal).
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Atakan Restoran sayfanızı inceledim: 4,5 puan ve 379 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,5 puan ve 379 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Atakan Restoran için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Atakan Restoran* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (atakanrestoran.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. atakanrestoran.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1452,27 +1041,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: 7/24 açık çorba + ocakbaşı; Işıkkent'te ikinci şubesi var (@corbacorbaocakbasi_1).
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Çorba & Çorba Ocakbaşı sayfanızı inceledim: 4,7 puan ve 94 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,7 puan ve 94 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Çorba & Çorba Ocakbaşı için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Çorba & Çorba Ocakbaşı* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (corbacorbaocakbasi.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. corbacorbaocakbasi.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1482,27 +1060,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Alsancak'ta Ege zeytinyağlı mezeleri, deniz ürünleri ve canlı müzikli rakı sofrası; rezervasyon sayfası olan bir site işine yarar.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Alsancak Olive Meyhane sayfanızı inceledim: 4,7 puan ve 747 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,7 puan ve 747 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Alsancak Olive Meyhane için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Alsancak Olive Meyhane* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (alsancakolivemeyhane.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. alsancakolivemeyhane.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1512,27 +1079,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Konak merkezde kebap ve geleneksel Türk mutfağı, doyurucu porsiyonlar; görece yeni işletme (yüksek puan, 124 yorum), Instagram bulunamadı.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Konak Kebap Evi sayfanızı inceledim: 4,8 puan ve 124 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,8 puan ve 124 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Konak Kebap Evi için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Konak Kebap Evi* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (konakkebapevi.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. konakkebapevi.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1542,27 +1098,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Odun ateşinde pide, kebap ve pizza; aile salonu, ev/iş yerine servis; Çarşamba kapalı. Instagram bulunamadı.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Öz Aydınlı - Pide & Kebap & Pizza Salonu sayfanızı inceledim: 4,8 puan ve 116 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,8 puan ve 116 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Öz Aydınlı - Pide & Kebap & Pizza Salonu için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Öz Aydınlı - Pide & Kebap & Pizza Salonu* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (ozaydinlipidekebappizzasalonu.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. ozaydinlipidekebappizzasalonu.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1572,27 +1117,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Anadolu Caddesi üzerinde Ödemiş köftesi uzmanı ('benzersiz Ödemiş köfte deneyimi'); 4.8 puan.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Ruveyda Ödemiş Köftecisi sayfanızı inceledim: 4,8 puan ve 136 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,8 puan ve 136 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Ruveyda Ödemiş Köftecisi için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Ruveyda Ödemiş Köftecisi* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (ruveydaodemiskoftecisi.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. ruveydaodemiskoftecisi.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1602,27 +1136,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: İzmir sokak lezzeti söğüş dürüm ve midye, 'Saraydan Sokağa Ustalık' sloganı; Seferihisar'da da şubesi var, IG marka hesabı ~7,1B takipçi.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Hünkar Söğüş sayfanızı inceledim: 5,0 puan ve 115 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 5,0 puan ve 115 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Hünkar Söğüş için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Hünkar Söğüş* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (hunkarsogus.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. hunkarsogus.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1632,27 +1155,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Gaziemir'de Orta Asya (Özbek) lezzetleri sunan aile restoranı; IG ~10,6B takipçi, niş mutfak = görsel ağırlıklı site için güçlü aday.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki LOBAR'S KITCHEN sayfanızı inceledim: 4,8 puan ve 94 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,8 puan ve 94 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *LOBAR'S KITCHEN için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *LOBAR'S KITCHEN* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (lobarskitchen.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. lobarskitchen.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1662,27 +1174,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Gaziemir'in canlı müzikli ocakbaşı-meyhanesi, aileyle gelinebilir konsept; sanatçı/program duyuruları için site işine yarar. Resmi IG hesabı bulunamadı (sadece konum etiketi).
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Cadde Sahne sayfanızı inceledim: 4,2 puan ve 555 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,2 puan ve 555 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Cadde Sahne için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Cadde Sahne* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (caddesahne.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. caddesahne.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
@@ -1692,27 +1193,16 @@ Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortala
 - Not: Butik kafe-restoran: hamburger, pizza, tost, kahve ve tatlı; 03:00'a kadar açık, telefonla + Yemeksepeti/Trendyol/Getir siparişi.
 
 ```
-Merhaba 👋
-Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Mahalle Buca sayfanızı inceledim: 4,9 puan ve 110 yorum, müşterileriniz sizi gerçekten seviyor 👏
+Merhaba 👋 Ben Muhsin Deniz.
 
-Ama bir eksik var: Google'da sizi bulan müşteri menüye, fiyatlara ve fotoğraflara ulaşabileceği bir web sitesi bulamıyor. Aç gelen müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
+Google'da 4,9 puan ve 110 yorumunuz var, müşterileriniz sizi seviyor 👏 Ama menünüzü gösteren bir siteniz olmadığı için aç müşteri, menüsünü 10 saniyede gördüğü rakibe gidiyor.
 
-Bu yüzden *Mahalle Buca için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
+Bu yüzden *Mahalle Buca* için fotoğraflı menü ve WhatsApp rezervasyonlu özel bir site hazırladım 👇
 [SİTE LİNKİ]
 
-✅ Fotoğraflı dijital menü (QR kodla masalara da koyabilirsiniz)
-✅ Tek dokunuşla WhatsApp'tan rezervasyon ve paket sipariş
-✅ Google puanınız, çalışma saatleri, harita ve yol tarifi
-✅ Telefonda hızlı açılan, iştah açan bir tasarım
+Kendi alan adınızla (mahallebuca.com) yayına almak *tek seferlik 17.000 TL*. Ayda sadece 4 yeni masa bile yılda 70.000 TL'yi aşkın ciro demek.
 
-Kendi alan adınızla (örn. mahallebuca.com) yayına almanın bedeli *tek seferlik 17.000 TL*.
-
-Bunu masraf değil yatırım olarak düşünün: ayda sadece 4 yeni masa (ortalama 1.500 TL hesap) yılda 72.000 TL ciro demek. Site, ilk ayların ek müşterisiyle kendini çıkarır; sonrası komisyonsuz, 7/24 çalışan bir vitrin.
-
-İnceleyin, beğenmezseniz hiçbir yükümlülüğünüz yok. Beğenirseniz birlikte düzenleyip hemen yayına alalım 🍽️
-
-İlgilenmiyorsanız "hayır" yazmanız yeterli, bir daha rahatsız etmem.
-[Adınız]
+Beğenirseniz 3 gün içinde yayındasınız. İlgilenmezseniz "hayır" yazmanız yeterli 🙏
 ```
 
 ---
