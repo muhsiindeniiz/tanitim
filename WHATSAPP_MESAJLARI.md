@@ -1,6 +1,6 @@
 # WhatsApp mesajları
 
-Fiyat: 17.000 TL · Site adresleri: https://tanitim-site.vercel.app/<isim>
+Fiyat: 17.000 TL · Site adresleri: https://tanitim-tanitim-site.vercel.app/<isim>
 
 Gönderim: CSV'deki `whatsapp_linki` sütununa tıklayınca mesaj hazır açılır; okuyup kendiniz gönderin. Yeni numaradan günde 15–20'den fazla soğuk mesaj atmayın (WhatsApp hesabı kısıtlanabilir).
 
@@ -11,7 +11,7 @@ Gönderim: CSV'deki `whatsapp_linki` sütununa tıklayınca mesaj hazır açıl�
 ## Karınca Pet Market · Buca
 - Telefon: 05073831905 · Durum: **Site bozuk / açılmıyor** · Instagram: @karincapetizmir
 - Tespit: Instagram profilinizdeki esnaf.pro/karinca bağlantısı şu an "Sayfa bulunamadı" hatası veriyor
-- Demo site: https://tanitim-site.vercel.app/karinca-pet
+- Demo site: https://tanitim-tanitim-site.vercel.app/karinca-pet
 
 ```
 Merhaba Mahmut Bey 👋
@@ -20,7 +20,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Instagram profilinizdeki esnaf.pro/karinca bağlantısı şu an "Sayfa bulunamadı" hatası veriyor. Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
 
 Bu yüzden *Karınca Pet Market için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/karinca-pet
+https://tanitim-tanitim-site.vercel.app/karinca-pet
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 111 yorum), çalışma saatleri, harita ve yol tarifi
@@ -40,7 +40,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Karınca Pet Market için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/karinca-pet
+https://tanitim-tanitim-site.vercel.app/karinca-pet
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -49,7 +49,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Jako Pet Shop · Karşıyaka
 - Telefon: 05375236677 · Durum: **Site yok** · Instagram: @jako.petshop
 - Tespit: Google'da işletmenize ait bir web sitesi görünmüyor; Instagram'daki bağlantı da Yemeksepeti'ne gidiyor
-- Demo site: https://tanitim-site.vercel.app/jako-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/jako-petshop
 
 ```
 Merhaba 👋
@@ -58,7 +58,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Karşıyaka petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Jako Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/jako-petshop
+https://tanitim-tanitim-site.vercel.app/jako-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 56 yorum), çalışma saatleri, harita ve yol tarifi
@@ -78,7 +78,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Jako Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/jako-petshop
+https://tanitim-tanitim-site.vercel.app/jako-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -87,7 +87,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Köylü Akvaryum Petshop · Çiğli
 - Telefon: 05330344413 · Durum: **Site yok** · Instagram: @koyluakvaryumpetshop
 - Tespit: 391 yorumla bölgenin en çok yorum alan petshop'larından birisiniz ama Google'da bir web siteniz yok
-- Demo site: https://tanitim-site.vercel.app/koylu-akvaryum
+- Demo site: https://tanitim-tanitim-site.vercel.app/koylu-akvaryum
 
 ```
 Merhaba 👋
@@ -96,7 +96,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Çiğli petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Köylü Akvaryum Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/koylu-akvaryum
+https://tanitim-tanitim-site.vercel.app/koylu-akvaryum
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,3 ★, 391 yorum), çalışma saatleri, harita ve yol tarifi
@@ -116,7 +116,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Köylü Akvaryum Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/koylu-akvaryum
+https://tanitim-tanitim-site.vercel.app/koylu-akvaryum
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -125,7 +125,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Ünsallar Pet Shop · Buca
 - Telefon: 05544569029 · Durum: **Site bozuk / açılmıyor** · Instagram: @unsallar_petshop
 - Tespit: Instagram profilinizde yazan www.unsallarpetshop.com adresi şu an açılmıyor (alan adı çalışmıyor)
-- Demo site: https://tanitim-site.vercel.app/unsallar-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/unsallar-petshop
 
 ```
 Merhaba Halil Bey 👋
@@ -134,7 +134,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Instagram profilinizde yazan www.unsallarpetshop.com adresi şu an açılmıyor (alan adı çalışmıyor). Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
 
 Bu yüzden *Ünsallar Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/unsallar-petshop
+https://tanitim-tanitim-site.vercel.app/unsallar-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,5 ★, 200 yorum), çalışma saatleri, harita ve yol tarifi
@@ -154,7 +154,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Ünsallar Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/unsallar-petshop
+https://tanitim-tanitim-site.vercel.app/unsallar-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -163,7 +163,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Elif Akvaryum Pet Shop · Bayraklı
 - Telefon: 05366674142 · Durum: **Site bozuk / açılmıyor** · Instagram: @elifakvaryumpetshop
 - Tespit: Instagram profilinizdeki elif-akvaryum-pet-shop.business.site adresi artık açılmıyor (Google bu site hizmetini kapattı, sayfa 404 veriyor)
-- Demo site: https://tanitim-site.vercel.app/elif-akvaryum
+- Demo site: https://tanitim-tanitim-site.vercel.app/elif-akvaryum
 
 ```
 Merhaba 👋
@@ -172,7 +172,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Instagram profilinizdeki elif-akvaryum-pet-shop.business.site adresi artık açılmıyor (Google bu site hizmetini kapattı, sayfa 404 veriyor). Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
 
 Bu yüzden *Elif Akvaryum Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/elif-akvaryum
+https://tanitim-tanitim-site.vercel.app/elif-akvaryum
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 184 yorum), çalışma saatleri, harita ve yol tarifi
@@ -192,7 +192,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Elif Akvaryum Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/elif-akvaryum
+https://tanitim-tanitim-site.vercel.app/elif-akvaryum
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -201,7 +201,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Anka Petshop · Buca
 - Telefon: 05365944540 · Durum: **Site yapım aşamasında** · Instagram: @ankapetshop3535
 - Tespit: ankapetshop.com adresiniz uzun süredir "Hazırlanıyoruz" sayfasında duruyor
-- Demo site: https://tanitim-site.vercel.app/anka-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/anka-petshop
 
 ```
 Merhaba Aşkın Bey 👋
@@ -210,7 +210,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: ankapetshop.com adresiniz uzun süredir "Hazırlanıyoruz" sayfasında duruyor. Müşteri tarafında bu "henüz hazır değiliz" mesajı veriyor ve güveni zedeliyor.
 
 Bu yüzden *Anka Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/anka-petshop
+https://tanitim-tanitim-site.vercel.app/anka-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 172 yorum), çalışma saatleri, harita ve yol tarifi
@@ -230,7 +230,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Anka Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/anka-petshop
+https://tanitim-tanitim-site.vercel.app/anka-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -239,7 +239,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Tarçın Pet Kuaför & Petshop · Buca
 - Telefon: 05452370584 · Durum: **Sadece pazaryeri/sipariş linki** · Instagram: @tarcinkuaforshop
 - Tespit: Google'da web sitesi olarak yalnızca bir sipariş botu sayfası görünüyor
-- Demo site: https://tanitim-site.vercel.app/tarcin-pet
+- Demo site: https://tanitim-tanitim-site.vercel.app/tarcin-pet
 
 ```
 Merhaba 👋
@@ -248,7 +248,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Google'da web sitesi olarak yalnızca bir sipariş botu sayfası görünüyor. Yani sizi arayan müşteri doğrudan size değil, komisyon ödediğiniz platforma yönleniyor.
 
 Bu yüzden *Tarçın Pet Kuaför & Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/tarcin-pet
+https://tanitim-tanitim-site.vercel.app/tarcin-pet
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 151 yorum), çalışma saatleri, harita ve yol tarifi
@@ -268,7 +268,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Tarçın Pet Kuaför & Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/tarcin-pet
+https://tanitim-tanitim-site.vercel.app/tarcin-pet
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -277,7 +277,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Çizmeli Kedi Petshop · Bayraklı
 - Telefon: 05541813564 · Durum: **Sadece Instagram** · Instagram: @cizmelikedipetshop35
 - Tespit: Google'da web sitesi olarak yalnızca Instagram hesabınız görünüyor; Instagram'da da henüz paylaşım yok
-- Demo site: https://tanitim-site.vercel.app/cizmeli-kedi
+- Demo site: https://tanitim-tanitim-site.vercel.app/cizmeli-kedi
 
 ```
 Merhaba 👋
@@ -286,7 +286,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
 
 Bu yüzden *Çizmeli Kedi Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/cizmeli-kedi
+https://tanitim-tanitim-site.vercel.app/cizmeli-kedi
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 130 yorum), çalışma saatleri, harita ve yol tarifi
@@ -306,7 +306,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Çizmeli Kedi Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/cizmeli-kedi
+https://tanitim-tanitim-site.vercel.app/cizmeli-kedi
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -315,7 +315,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Cadde Petshop · Karşıyaka
 - Telefon: 05346992433 · Durum: **Site yok** · Instagram: bulunamadı
 - Tespit: 112 yorumunuz var ama Google'da bir web siteniz ve Instagram bağlantınız görünmüyor
-- Demo site: https://tanitim-site.vercel.app/cadde-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/cadde-petshop
 
 ```
 Merhaba 👋
@@ -324,7 +324,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Cadde Pe
 Ama bir eksik var: Google'da "Karşıyaka petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Cadde Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/cadde-petshop
+https://tanitim-tanitim-site.vercel.app/cadde-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,6 ★, 112 yorum), çalışma saatleri, harita ve yol tarifi
@@ -344,7 +344,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Cadde Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/cadde-petshop
+https://tanitim-tanitim-site.vercel.app/cadde-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -353,7 +353,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## İzmir Petshop & Yem · Bayraklı
 - Telefon: 05370496992 · Durum: **Sadece Instagram** · Instagram: @izmirpetshopyem
 - Tespit: Google'da web sitesi olarak yalnızca Instagram hesabınız görünüyor
-- Demo site: https://tanitim-site.vercel.app/izmir-petshop-yem
+- Demo site: https://tanitim-tanitim-site.vercel.app/izmir-petshop-yem
 
 ```
 Merhaba Süleyman Bey 👋
@@ -362,7 +362,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
 
 Bu yüzden *İzmir Petshop & Yem için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/izmir-petshop-yem
+https://tanitim-tanitim-site.vercel.app/izmir-petshop-yem
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 104 yorum), çalışma saatleri, harita ve yol tarifi
@@ -382,7 +382,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, İzmir Petshop & Yem için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/izmir-petshop-yem
+https://tanitim-tanitim-site.vercel.app/izmir-petshop-yem
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -391,7 +391,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Elada Petshop · Karşıyaka
 - Telefon: 05496544567 · Durum: **Site yapım aşamasında** · Instagram: @eladapetshop35
 - Tespit: Instagram profilinizdeki www.eladapetshop.com adresi şu an "yapım aşamasında" sayfası gösteriyor
-- Demo site: https://tanitim-site.vercel.app/elada-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/elada-petshop
 
 ```
 Merhaba 👋
@@ -400,7 +400,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Instagram profilinizdeki www.eladapetshop.com adresi şu an "yapım aşamasında" sayfası gösteriyor. Müşteri tarafında bu "henüz hazır değiliz" mesajı veriyor ve güveni zedeliyor.
 
 Bu yüzden *Elada Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/elada-petshop
+https://tanitim-tanitim-site.vercel.app/elada-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 87 yorum), çalışma saatleri, harita ve yol tarifi
@@ -420,7 +420,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Elada Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/elada-petshop
+https://tanitim-tanitim-site.vercel.app/elada-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -429,7 +429,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## German Pet Shop & Akvaryum · Buca
 - Telefon: 05078701230 · Durum: **Sadece pazaryeri/sipariş linki** · Instagram: @german_petshop_buca
 - Tespit: Google'da web sitesi olarak yalnızca Trendyol mağazanız görünüyor
-- Demo site: https://tanitim-site.vercel.app/german-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/german-petshop
 
 ```
 Merhaba Kenan Bey 👋
@@ -438,7 +438,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Google'da web sitesi olarak yalnızca Trendyol mağazanız görünüyor. Yani sizi arayan müşteri doğrudan size değil, komisyon ödediğiniz platforma yönleniyor.
 
 Bu yüzden *German Pet Shop & Akvaryum için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/german-petshop
+https://tanitim-tanitim-site.vercel.app/german-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 83 yorum), çalışma saatleri, harita ve yol tarifi
@@ -458,7 +458,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, German Pet Shop & Akvaryum için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/german-petshop
+https://tanitim-tanitim-site.vercel.app/german-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -467,7 +467,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Nuhun Gemisi Petshop · Konak
 - Telefon: 05523310527 · Durum: **Site yok** · Instagram: @nuhungemisipetshopalsancak
 - Tespit: 80 yorumda 4,9 puanınız var ama Google'da bir web siteniz görünmüyor
-- Demo site: https://tanitim-site.vercel.app/nuhun-gemisi
+- Demo site: https://tanitim-tanitim-site.vercel.app/nuhun-gemisi
 
 ```
 Merhaba 👋
@@ -476,7 +476,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Konak petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Nuhun Gemisi Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/nuhun-gemisi
+https://tanitim-tanitim-site.vercel.app/nuhun-gemisi
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,9 ★, 80 yorum), çalışma saatleri, harita ve yol tarifi
@@ -496,7 +496,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Nuhun Gemisi Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/nuhun-gemisi
+https://tanitim-tanitim-site.vercel.app/nuhun-gemisi
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -505,7 +505,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Çiğli Vet Petshop · Çiğli
 - Telefon: 05362744491 · Durum: **Site bozuk / açılmıyor** · Instagram: bulunamadı
 - Tespit: Google'da görünen web siteniz (ucuzlatansite.com) şu an açılmıyor; alan adı çalışmıyor
-- Demo site: https://tanitim-site.vercel.app/cigli-vet-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/cigli-vet-petshop
 
 ```
 Merhaba 👋
@@ -514,7 +514,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Çiğli 
 Ama bir şey dikkatimi çekti: Google'da görünen web siteniz (ucuzlatansite.com) şu an açılmıyor; alan adı çalışmıyor. Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
 
 Bu yüzden *Çiğli Vet Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/cigli-vet-petshop
+https://tanitim-tanitim-site.vercel.app/cigli-vet-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,4 ★, 77 yorum), çalışma saatleri, harita ve yol tarifi
@@ -534,7 +534,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Çiğli Vet Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/cigli-vet-petshop
+https://tanitim-tanitim-site.vercel.app/cigli-vet-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -543,7 +543,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Şans Pet Shop · Buca
 - Telefon: 05536252292 · Durum: **Site yok** · Instagram: @sans.petshop
 - Tespit: Google'da bir web siteniz görünmüyor
-- Demo site: https://tanitim-site.vercel.app/sans-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/sans-petshop
 
 ```
 Merhaba 👋
@@ -552,7 +552,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Buca petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Şans Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/sans-petshop
+https://tanitim-tanitim-site.vercel.app/sans-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,6 ★, 71 yorum), çalışma saatleri, harita ve yol tarifi
@@ -572,7 +572,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Şans Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/sans-petshop
+https://tanitim-tanitim-site.vercel.app/sans-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -581,7 +581,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Asvaryum Pet Shop · Gaziemir
 - Telefon: 05364521177 · Durum: **Site yok** · Instagram: @asvaryumpetshopp
 - Tespit: Instagram'da 4.500'ü aşkın takipçiniz var ama Google'da bir web siteniz yok
-- Demo site: https://tanitim-site.vercel.app/asvaryum-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/asvaryum-petshop
 
 ```
 Merhaba 👋
@@ -590,7 +590,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Gaziemir petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Asvaryum Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/asvaryum-petshop
+https://tanitim-tanitim-site.vercel.app/asvaryum-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,9 ★, 71 yorum), çalışma saatleri, harita ve yol tarifi
@@ -610,7 +610,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Asvaryum Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/asvaryum-petshop
+https://tanitim-tanitim-site.vercel.app/asvaryum-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -619,7 +619,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Yıldız Petshop · Çiğli
 - Telefon: 05068285047 · Durum: **Site yok** · Instagram: @yildiz_petshop35
 - Tespit: Google'da bir web siteniz görünmüyor
-- Demo site: https://tanitim-site.vercel.app/yildiz-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/yildiz-petshop
 
 ```
 Merhaba 👋
@@ -628,7 +628,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Çiğli petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Yıldız Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/yildiz-petshop
+https://tanitim-tanitim-site.vercel.app/yildiz-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 71 yorum), çalışma saatleri, harita ve yol tarifi
@@ -648,7 +648,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Yıldız Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/yildiz-petshop
+https://tanitim-tanitim-site.vercel.app/yildiz-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -657,7 +657,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Buca Petrick Pet Shop & Pet Kuaför · Buca
 - Telefon: 05524359595 · Durum: **Sadece Instagram** · Instagram: @petrickpetmarket
 - Tespit: Google'da web sitesi olarak yalnızca Instagram hesabınız görünüyor
-- Demo site: https://tanitim-site.vercel.app/petrick-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/petrick-petshop
 
 ```
 Merhaba 👋
@@ -666,7 +666,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
 
 Bu yüzden *Buca Petrick Pet Shop & Pet Kuaför için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/petrick-petshop
+https://tanitim-tanitim-site.vercel.app/petrick-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,6 ★, 69 yorum), çalışma saatleri, harita ve yol tarifi
@@ -686,7 +686,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Buca Petrick Pet Shop & Pet Kuaför için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/petrick-petshop
+https://tanitim-tanitim-site.vercel.app/petrick-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -695,7 +695,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Ali Can Pet Shop · Konak
 - Telefon: 05466573535 · Durum: **Sadece Instagram** · Instagram: @alicanpetshop
 - Tespit: Google'da web sitesi olarak yalnızca Instagram hesabınız görünüyor
-- Demo site: https://tanitim-site.vercel.app/alican-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/alican-petshop
 
 ```
 Merhaba 👋
@@ -704,7 +704,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
 
 Bu yüzden *Ali Can Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/alican-petshop
+https://tanitim-tanitim-site.vercel.app/alican-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 56 yorum), çalışma saatleri, harita ve yol tarifi
@@ -724,7 +724,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Ali Can Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/alican-petshop
+https://tanitim-tanitim-site.vercel.app/alican-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -733,7 +733,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Paşa Pet Shop · Bornova
 - Telefon: 05425388336 · Durum: **Site yok** · Instagram: bulunamadı
 - Tespit: Google'da bir web siteniz ve Instagram bağlantınız görünmüyor
-- Demo site: https://tanitim-site.vercel.app/pasa-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/pasa-petshop
 
 ```
 Merhaba 👋
@@ -742,7 +742,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Paşa Pe
 Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Paşa Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/pasa-petshop
+https://tanitim-tanitim-site.vercel.app/pasa-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 55 yorum), çalışma saatleri, harita ve yol tarifi
@@ -762,7 +762,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Paşa Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/pasa-petshop
+https://tanitim-tanitim-site.vercel.app/pasa-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -771,7 +771,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Uras Petshop · Bornova
 - Telefon: 05442585578 · Durum: **Site yok** · Instagram: bulunamadı
 - Tespit: Google'da bir web siteniz yok; bir yorumda "açık gösteriyor ama açık değil" yazılmış, yani müşteriler güncel saatlerinize ulaşamıyor
-- Demo site: https://tanitim-site.vercel.app/uras-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/uras-petshop
 
 ```
 Merhaba 👋
@@ -780,7 +780,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Uras Pet
 Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Uras Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/uras-petshop
+https://tanitim-tanitim-site.vercel.app/uras-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 53 yorum), çalışma saatleri, harita ve yol tarifi
@@ -800,7 +800,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Uras Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/uras-petshop
+https://tanitim-tanitim-site.vercel.app/uras-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -809,7 +809,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Lina Petshop & Kuaför · Bornova
 - Telefon: 05383148088 · Durum: **Site yok** · Instagram: @linapetshop
 - Tespit: Google'da bir web siteniz görünmüyor
-- Demo site: https://tanitim-site.vercel.app/lina-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/lina-petshop
 
 ```
 Merhaba Ceren Hanım 👋
@@ -818,7 +818,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Lina Petshop & Kuaför için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/lina-petshop
+https://tanitim-tanitim-site.vercel.app/lina-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,9 ★, 51 yorum), çalışma saatleri, harita ve yol tarifi
@@ -838,7 +838,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Lina Petshop & Kuaför için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/lina-petshop
+https://tanitim-tanitim-site.vercel.app/lina-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -847,7 +847,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Maya Pet Shop & Pet Kuaför · Bornova
 - Telefon: 05465456292 · Durum: **Site yok** · Instagram: bulunamadı
 - Tespit: Google'da bir web siteniz yok; siparişleriniz Yemeksepeti üzerinden geliyor ve gecikmeler kötü yoruma dönüşebiliyor
-- Demo site: https://tanitim-site.vercel.app/maya-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/maya-petshop
 
 ```
 Merhaba 👋
@@ -856,7 +856,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Maya Pet
 Ama bir eksik var: Google'da "Bornova petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Maya Pet Shop & Pet Kuaför için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/maya-petshop
+https://tanitim-tanitim-site.vercel.app/maya-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 49 yorum), çalışma saatleri, harita ve yol tarifi
@@ -876,7 +876,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Maya Pet Shop & Pet Kuaför için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/maya-petshop
+https://tanitim-tanitim-site.vercel.app/maya-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -885,7 +885,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Golden Pet Shop · Konak
 - Telefon: 05519651984 · Durum: **Site yok** · Instagram: @golden_petshop35
 - Tespit: Google'da bir web siteniz görünmüyor
-- Demo site: https://tanitim-site.vercel.app/golden-petshop
+- Demo site: https://tanitim-tanitim-site.vercel.app/golden-petshop
 
 ```
 Merhaba Sercan Bey 👋
@@ -894,7 +894,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir eksik var: Google'da "Konak petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Golden Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/golden-petshop
+https://tanitim-tanitim-site.vercel.app/golden-petshop
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,7 ★, 46 yorum), çalışma saatleri, harita ve yol tarifi
@@ -914,7 +914,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Golden Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/golden-petshop
+https://tanitim-tanitim-site.vercel.app/golden-petshop
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -923,7 +923,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## İzmirPups Petshop · Bornova
 - Telefon: 05339303545 · Durum: **Sadece Instagram** · Instagram: bulunamadı
 - Tespit: Google'da web sitesi olarak yalnızca eski bir Instagram gönderisinin bağlantısı görünüyor
-- Demo site: https://tanitim-site.vercel.app/izmirpups
+- Demo site: https://tanitim-tanitim-site.vercel.app/izmirpups
 
 ```
 Merhaba 👋
@@ -932,7 +932,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki İzmirPu
 Ama bir eksik var: Google'da web sitesi yerine sadece Instagram'ınız görünüyor. Instagram'ı olmayan ya da hızlıca saat, adres, ürün bakmak isteyen müşteri orada kayboluyor.
 
 Bu yüzden *İzmirPups Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/izmirpups
+https://tanitim-tanitim-site.vercel.app/izmirpups
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 40 yorum), çalışma saatleri, harita ve yol tarifi
@@ -952,7 +952,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, İzmirPups Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/izmirpups
+https://tanitim-tanitim-site.vercel.app/izmirpups
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -961,7 +961,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Pati Masalı Petshop · Karşıyaka
 - Telefon: 05524766997 · Durum: **Site bozuk / açılmıyor** · Instagram: bulunamadı
 - Tespit: Google'daki web sitesi bağlantınız kaldırılmış bir Instagram hesabına (alaybeypetshop) gidiyor; tıklayan müşteri "Profil kullanılamıyor" sayfası görüyor
-- Demo site: https://tanitim-site.vercel.app/pati-masali
+- Demo site: https://tanitim-tanitim-site.vercel.app/pati-masali
 
 ```
 Merhaba 👋
@@ -970,7 +970,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Pati Mas
 Ama bir şey dikkatimi çekti: Google'daki web sitesi bağlantınız kaldırılmış bir Instagram hesabına (alaybeypetshop) gidiyor; tıklayan müşteri "Profil kullanılamıyor" sayfası görüyor. Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
 
 Bu yüzden *Pati Masalı Petshop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/pati-masali
+https://tanitim-tanitim-site.vercel.app/pati-masali
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (5,0 ★, 40 yorum), çalışma saatleri, harita ve yol tarifi
@@ -990,7 +990,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Pati Masalı Petshop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/pati-masali
+https://tanitim-tanitim-site.vercel.app/pati-masali
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -999,7 +999,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Güven Akvaryum Pet Shop · Karabağlar
 - Telefon: 05308603369 · Durum: **Site yok** · Instagram: bulunamadı
 - Tespit: Google'da web sitesi olarak yalnızca bir WhatsApp bağlantısı görünüyor
-- Demo site: https://tanitim-site.vercel.app/guven-akvaryum
+- Demo site: https://tanitim-tanitim-site.vercel.app/guven-akvaryum
 
 ```
 Merhaba 👋
@@ -1008,7 +1008,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Güven A
 Ama bir eksik var: Google'da "Karabağlar petshop" diye arayan müşteri sizi buluyor ama tıklayacağı bir web siteniz yok. Telefonda sitesi olan rakibe geçmek tek dokunuş.
 
 Bu yüzden *Güven Akvaryum Pet Shop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/guven-akvaryum
+https://tanitim-tanitim-site.vercel.app/guven-akvaryum
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 40 yorum), çalışma saatleri, harita ve yol tarifi
@@ -1028,7 +1028,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Güven Akvaryum Pet Shop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/guven-akvaryum
+https://tanitim-tanitim-site.vercel.app/guven-akvaryum
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -1037,7 +1037,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Duru Pet Market · Buca
 - Telefon: 02324200004 · Durum: **Site bozuk / açılmıyor** · Instagram: @durupetmarket
 - Tespit: Google'da ve Instagram'da yazan www.durupetmarket.com adresi şu an açılmıyor (alan adı çalışmıyor)
-- Demo site: https://tanitim-site.vercel.app/duru-pet-market
+- Demo site: https://tanitim-tanitim-site.vercel.app/duru-pet-market
 
 > ⚠️ Sabit hat: WhatsApp'ı olmayabilir, önce arayıp WhatsApp numarası sorun.
 
@@ -1048,7 +1048,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google ve Instagram'
 Ama bir şey dikkatimi çekti: Google'da ve Instagram'da yazan www.durupetmarket.com adresi şu an açılmıyor (alan adı çalışmıyor). Sizi araştıran müşteri bu hatayı görünce "kapanmış mı?" diye düşünüp başka yere gidebiliyor.
 
 Bu yüzden *Duru Pet Market için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/duru-pet-market
+https://tanitim-tanitim-site.vercel.app/duru-pet-market
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 62 yorum), çalışma saatleri, harita ve yol tarifi
@@ -1068,7 +1068,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Duru Pet Market için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/duru-pet-market
+https://tanitim-tanitim-site.vercel.app/duru-pet-market
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
@@ -1077,7 +1077,7 @@ Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz dü
 ## Rainbow35 PetShop · Bayraklı
 - Telefon: 05327221101 · Durum: **Site yapım aşamasında** · Instagram: bulunamadı
 - Tespit: rainbow35.com adresiniz şu an "Coming Soon" (çok yakında) sayfasında duruyor
-- Demo site: https://tanitim-site.vercel.app/rainbow35
+- Demo site: https://tanitim-tanitim-site.vercel.app/rainbow35
 
 ```
 Merhaba Yasemin Hanım 👋
@@ -1086,7 +1086,7 @@ Ben İzmir'de yerel işletmelere web sitesi hazırlıyorum. Google'daki Rainbow3
 Ama bir şey dikkatimi çekti: rainbow35.com adresiniz şu an "Coming Soon" (çok yakında) sayfasında duruyor. Müşteri tarafında bu "henüz hazır değiliz" mesajı veriyor ve güveni zedeliyor.
 
 Bu yüzden *Rainbow35 PetShop için özel* bir site tasarladım. Şu an yayında, telefonunuzdan hemen açıp bakabilirsiniz 👇
-https://tanitim-site.vercel.app/rainbow35
+https://tanitim-tanitim-site.vercel.app/rainbow35
 
 ✅ Tek dokunuşla WhatsApp'tan sipariş: müşteri ürünü yazıyor, mesaj size hazır düşüyor
 ✅ Google puanınız (4,8 ★, 25 yorum), çalışma saatleri, harita ve yol tarifi
@@ -1106,7 +1106,7 @@ Bunu masraf değil yatırım olarak düşünün: ayda 2.000 TL mama alan *tek bi
 **Takip mesajı (2–3 gün sonra):**
 ```
 Merhaba, Rainbow35 PetShop için hazırladığım siteye bakma fırsatınız oldu mu? 👇
-https://tanitim-site.vercel.app/rainbow35
+https://tanitim-tanitim-site.vercel.app/rainbow35
 Değiştirmek istediğiniz bir şey varsa (renk, fotoğraf, yazı) ücretsiz düzenleyip tekrar gönderebilirim. Kısa bir sesli mesaj da atabilirsiniz 🙂
 ```
 
