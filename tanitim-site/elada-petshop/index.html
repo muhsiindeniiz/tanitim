@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elada Petshop · Karşıyaka Petshop | Mama, Aksesuar, Alo Mama</title>
+<meta name="description" content="Elada Petshop Karşıyaka Alaybey: kedi köpek maması, ödül maması, aksesuar, hijyen ve temizlik ürünleri.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2E6FE8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Elada Petshop · Size özel web sitesi önizlemesi">
+<meta property="og:description" content="Karşıyaka · ★ 4,8 (87 Google yorumu) · WhatsApp&#x27;tan sipariş">
+<meta property="og:image" content="https://tanitim-site.vercel.app/elada-petshop/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://tanitim-site.vercel.app/elada-petshop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/elada-petshop/img/logo.jpg">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --p:#2E6FE8; --pd:#1E51B8; --a:#FFC145; --soft:#E7EFFE;
+  --ink:#1d2433; --muted:#5b6475; --line:#e8e2da; --card:#ffffff; --bg:#fffaf5;
+  --wa:#25D366; --r:22px; --shadow:0 10px 30px rgba(29,36,51,.08), 0 2px 6px rgba(29,36,51,.05);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.ribbon{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 40px 8px 16px;position:relative}
+.ribbon b{color:var(--a)}
+.ribbon button{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;opacity:.7;font-size:18px;cursor:pointer;padding:4px 8px}
+header{position:sticky;top:0;z-index:40;background:rgba(255,250,245,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(0,0,0,.05)}
+.nav{display:flex;align-items:center;gap:12px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;min-width:0}
+.brand img,.brand svg{width:42px;height:42px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--soft);flex:none}
+.brand span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav nav{margin-left:auto;display:flex;gap:22px;font-weight:700;font-size:15px;color:var(--muted)}
+.nav nav a:hover{color:var(--p)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;padding:15px 24px;font-size:16px;border:2px solid transparent;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease, background .15s;font-family:inherit;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.35)}
+.btn-p{background:var(--p);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--p) 35%,transparent)}
+.btn-o{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-sm{padding:10px 16px;font-size:14px}
+.nav .btn{margin-left:8px}
+/* HERO */
+.hero{position:relative;padding:42px 0 64px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-30% -10% auto auto;width:640px;height:640px;background:radial-gradient(circle at center,var(--soft) 0,transparent 65%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:#aaa;box-shadow:0 0 0 4px rgba(0,0,0,.06)}
+.dot.open{background:#1fbf5b;box-shadow:0 0 0 4px rgba(31,191,91,.18);animation:pulse 2s infinite}
+.dot.closed{background:#e5484d;box-shadow:0 0 0 4px rgba(229,72,77,.15)}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(31,191,91,0)}}
+.hero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--p);position:relative;white-space:nowrap}
+.hero h1 em:after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.22em;background:var(--a);opacity:.35;border-radius:8px;z-index:-1}
+.lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:24px}
+.rating{display:flex;align-items:center;gap:14px;margin-bottom:26px}
+.stars{color:#f5b301;font-size:20px;letter-spacing:2px}
+.rating b{font-size:22px}
+.rating small{display:block;color:var(--muted);font-size:14px;font-weight:600}
+.g{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:var(--shadow);font-weight:800;color:#4285F4;font-size:18px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{position:relative}
+.hero-photo{border-radius:36px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px rgba(29,36,51,.18);transform:rotate(1.5deg);background:var(--soft)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.sticker{position:absolute;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:var(--shadow);font-weight:800;font-size:14px;display:flex;align-items:center;gap:10px;max-width:240px;line-height:1.25}
+.sticker i{font-style:normal;font-size:24px}
+.sticker small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+.s1{left:-26px;top:12%;animation:float 6s ease-in-out infinite}
+.s2{right:-18px;bottom:10%;animation:float 6s ease-in-out -3s infinite}
+.paw{position:absolute;opacity:.12;color:var(--p);width:90px;height:90px}
+@keyframes float{50%{transform:translateY(-10px)}}
+/* STRIP */
+.strip{background:var(--p);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:"Baloo 2";font-weight:700;font-size:20px}
+.strip .track{display:inline-block;animation:marq 30s linear infinite}
+.strip span{margin:0 22px}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:84px 0}
+.sec-head{max-width:660px;margin:0 auto 42px;text-align:center}
+.eyebrow{display:inline-block;color:var(--p);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+.sec-head p{color:var(--muted);font-size:18px}
+/* TRUST */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-34px;position:relative;z-index:2}
+.trust div{background:#fff;border-radius:var(--r);padding:20px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:center;font-weight:800;line-height:1.25}
+.trust i{font-style:normal;font-size:28px;width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;flex:none}
+.trust small{display:block;color:var(--muted);font-weight:600;font-size:13px}
+/* CATEGORIES */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat{background:#fff;border-radius:var(--r);padding:26px 22px;box-shadow:var(--shadow);transition:transform .2s;display:flex;flex-direction:column}
+.cat:hover{transform:translateY(-4px)}
+.cat .ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;font-size:34px;background:var(--soft);margin-bottom:16px}
+.cat h3{font-size:22px;margin-bottom:6px}
+.cat p{color:var(--muted);font-size:15px;flex:1}
+.cat a{margin-top:14px;font-weight:800;color:var(--p);font-size:15px}
+/* ORDER */
+.order{background:linear-gradient(135deg,var(--pd),var(--p));color:#fff;border-radius:36px;padding:56px;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.order:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.08)}
+.order h2{font-size:clamp(32px,4vw,46px);margin-bottom:14px}
+.order p{opacity:.9;font-size:18px;margin-bottom:18px}
+.order ul{list-style:none;display:grid;gap:10px;font-weight:700}
+.order li:before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2);margin-right:10px;font-size:13px}
+form.oform{background:#fff;color:var(--ink);border-radius:26px;padding:26px;position:relative;z-index:1;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+.oform label{display:block;font-weight:800;font-size:14px;margin:14px 0 8px}
+.oform label:first-child{margin-top:0}
+.pets{display:flex;flex-wrap:wrap;gap:8px}
+.pets label{display:inline-flex;position:relative}
+.pets input{position:absolute;opacity:0;pointer-events:none}
+.pets span{display:inline-flex;align-items:center;gap:6px;border:2px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;font-size:15px;user-select:none}
+.pets input:checked+span{border-color:var(--p);background:var(--soft);color:var(--pd)}
+.oform input[type=text],.oform input[type=number],.oform textarea{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;font-size:16px;outline:none;background:#fff}
+.oform input:focus,.oform textarea:focus{border-color:var(--p)}
+.row2{display:grid;grid-template-columns:1fr 110px;gap:10px}
+.oform .btn{width:100%;margin-top:18px}
+.oform .note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+/* GALLERY */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gal a{border-radius:20px;overflow:hidden;aspect-ratio:1;position:relative;background:var(--soft)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gal a:hover img{transform:scale(1.06)}
+.center{text-align:center;margin-top:30px}
+/* REVIEWS */
+.rev{display:grid;grid-template-columns:.8fr 2fr;gap:24px;align-items:stretch}
+.score{background:var(--ink);color:#fff;border-radius:28px;padding:34px;display:flex;flex-direction:column;justify-content:center}
+.score b{font-family:"Baloo 2";font-size:84px;line-height:1}
+.score .stars{font-size:24px;margin:6px 0 10px}
+.score p{opacity:.8}
+.hl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hl div{background:#fff;border-radius:24px;padding:26px;box-shadow:var(--shadow)}
+.hl i{font-style:normal;font-size:30px}
+.hl h3{font-size:21px;margin:10px 0 6px}
+.hl p{color:var(--muted);font-size:15px}
+.src{color:var(--muted);font-size:13px;margin-top:14px;text-align:center}
+/* VISIT */
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}
+.info{background:#fff;border-radius:28px;padding:30px;box-shadow:var(--shadow)}
+.info h3{font-size:24px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+table.hours{width:100%;border-collapse:collapse;margin-bottom:24px;font-size:16px}
+.hours td{padding:9px 0;border-bottom:1px dashed var(--line)}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--p);font-weight:800}
+.addr{display:flex;gap:12px;margin-bottom:18px;color:var(--muted);font-weight:600}
+.addr svg{flex:none;width:22px;height:22px;color:var(--p);margin-top:2px}
+.map{border-radius:28px;overflow:hidden;min-height:420px;box-shadow:var(--shadow);background:var(--soft)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+.info .btns{display:flex;flex-wrap:wrap;gap:10px}
+/* FINAL */
+.final{text-align:center;background:var(--soft);border-radius:36px;padding:60px 24px}
+.final h2{font-size:clamp(30px,4vw,46px);margin-bottom:10px}
+.final p{color:var(--muted);font-size:18px;margin-bottom:24px}
+.final .ctas{justify-content:center}
+footer{padding:40px 0 120px;color:var(--muted);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:26px}
+.foot .brand{color:var(--ink)}
+.social{display:flex;gap:10px}
+.social a{width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:var(--shadow)}
+.social svg{width:20px;height:20px}
+.credit{width:100%;text-align:center;font-size:12px;opacity:.7;margin-top:8px}
+/* MOBILE BAR */
+.mbar{display:none}
+.fab{position:fixed;right:22px;bottom:22px;z-index:50;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px rgba(37,211,102,.45);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:32px;height:32px;color:#fff}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (max-width:960px){
+  .hero-grid,.order,.rev,.visit{grid-template-columns:1fr}
+  .hero-art{max-width:440px;margin:0 auto;width:100%}
+  .trust{grid-template-columns:repeat(2,1fr);margin-top:0}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .hl{grid-template-columns:1fr}
+  .nav nav{display:none}
+  .nav .btn{margin-left:auto}
+  .order{padding:34px 22px;border-radius:28px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .hero{padding:26px 0 46px}
+  .hero h1{font-size:40px}
+  .lead{font-size:17px}
+  .ctas .btn{flex:1 1 100%}
+  .nav .btn{display:none}
+  .s1{left:-6px;top:6%}.s2{right:-6px}
+  .sticker{font-size:13px;padding:10px 12px}
+  section{padding:60px 0}
+  .cats{gap:12px}
+  .cat{padding:18px 14px}
+  .cat .ic{width:52px;height:52px;font-size:28px;margin-bottom:10px}
+  .cat h3{font-size:19px}
+  .cat p{font-size:14px}
+  .trust div{padding:14px;font-size:14px;flex-direction:column;align-items:flex-start;gap:8px}
+  .trust i{width:44px;height:44px;font-size:24px}
+  .gal{grid-template-columns:repeat(2,1fr);gap:10px}
+  .score b{font-size:64px}
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);padding:10px 12px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -6px 24px rgba(0,0,0,.08)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:800;font-size:12px;border-radius:14px;padding:8px 4px;background:var(--soft);color:var(--pd)}
+  .mbar a:first-child{background:var(--wa);color:#fff;flex-direction:row;gap:8px;font-size:15px}
+  .mbar svg{width:20px;height:20px}
+  .map,.map iframe{min-height:320px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ribbon" id="ribbon">✨ Tasarım önizlemesi · Bu site <b>Elada Petshop</b> için özel olarak hazırlanmıştır <button aria-label="Kapat" onclick="this.parentNode.remove()">×</button></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="/elada-petshop/img/logo.jpg" alt="Elada Petshop logo"><span>Elada Petshop</span></a>
+    <nav><a href="#urunler">Ürünler</a><a href="#siparis">Alo Mama</a><a href="#galeri">Galeri</a><a href="#yorumlar">Yorumlar</a><a href="#iletisim">İletişim</a></nav>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/905496544567?text=Merhaba%20Elada%20Petshop%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="chips">
+        <span class="chip">📍 Alaybey · Karşıyaka</span>
+        <span class="chip" id="status"><span class="dot"></span><span>Çalışma saatleri</span></span>
+      </div>
+      <h1>Alaybey'de dostlarınızın <em>adresi</em></h1>
+      <p class="lead">Yaş ve kuru mamada geniş seçenek, sürekli yenilenen aksesuar ve ödül mamaları. Deneyimli ekip, güler yüzlü hizmet.</p>
+      <div class="rating">
+        <div class="g">G</div>
+        <div><div><span class="stars">★★★★★</span> <b>4,8</b></div><small>87 Google yorumu</small></div>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/905496544567?text=Merhaba%20Elada%20Petshop%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>WhatsApp'tan Sipariş Ver</a>
+        <a class="btn btn-o" href="tel:05496544567"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>0549 654 45 67</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg class="paw" style="left:-40px;bottom:-30px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 13c-2.8 0-6 2.9-6 5.3C6 20 7.4 21 9 21c1.4 0 2-.7 3-.7s1.6.7 3 .7c1.6 0 3-1 3-2.7 0-2.4-3.2-5.3-6-5.3zM5.5 12.5C6.9 12.5 8 11 8 9.3S6.9 6 5.5 6 3 7.5 3 9.3s1.1 3.2 2.5 3.2zm13 0c1.4 0 2.5-1.5 2.5-3.2S19.9 6 18.5 6 16 7.5 16 9.3s1.1 3.2 2.5 3.2zM9 8.5c1.4 0 2.5-1.6 2.5-3.5S10.4 1.5 9 1.5 6.5 3.1 6.5 5 7.6 8.5 9 8.5zm6 0c1.4 0 2.5-1.6 2.5-3.5S16.4 1.5 15 1.5 12.5 3.1 12.5 5s1.1 3.5 2.5 3.5z"/></svg>
+      <div class="hero-photo"><img src="/elada-petshop/img/maps.jpg" alt="Elada Petshop" fetchpriority="high"></div>
+      <div class="sticker s1"><i>🍽️</i><span>Geniş mama çeşidi<small>Yaş &amp; kuru</small></span></div><div class="sticker s2"><i>⭐</i><span>4,8 / 5<small>87 Google yorumu</small></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track"><span>🐾 Kedi</span><span>🐾 Köpek</span><span>🐾 Kuş</span><span>🐾 Balık</span><span>🐾 Aksesuar &amp; Oyuncak</span><span>🐾 Bakım &amp; Hijyen</span><span>🐾 Kedi</span><span>🐾 Köpek</span><span>🐾 Kuş</span><span>🐾 Balık</span><span>🐾 Aksesuar &amp; Oyuncak</span><span>🐾 Bakım &amp; Hijyen</span><span>🐾 Kedi</span><span>🐾 Köpek</span><span>🐾 Kuş</span><span>🐾 Balık</span><span>🐾 Aksesuar &amp; Oyuncak</span><span>🐾 Bakım &amp; Hijyen</span><span>🐾 Kedi</span><span>🐾 Köpek</span><span>🐾 Kuş</span><span>🐾 Balık</span><span>🐾 Aksesuar &amp; Oyuncak</span><span>🐾 Bakım &amp; Hijyen</span></div></div>
+
+<div class="wrap"><div class="trust reveal" style="margin-top:28px"><div><i>🍽️</i><span>Geniş mama çeşidi<small>Yaş &amp; kuru</small></span></div><div><i>🎀</i><span>Yenilenen aksesuar<small>Her ay yeni</small></span></div><div><i>🧴</i><span>Hijyen &amp; temizlik<small>Ürünleri</small></span></div><div><i>⭐</i><span>4,8 Google puanı<small>87 yorum</small></span></div></div></div>
+
+<section id="urunler">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Neler var?</span><h2>Patili dostunuz için her şey</h2><p>Aradığınızı bulamazsanız yazın; sizin için temin edelim.</p></div>
+    <div class="cats"><div class="cat reveal"><div class="ic">🐱</div><h3>Kedi Maması &amp; Kum</h3><p>Kuru ve yaş mamalar, ödül maması, topaklanan kumlar.</p><a href="https://wa.me/905496544567?text=Merhaba%2C%20kedi%20mamas%C4%B1%20%26%20kum%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a></div><div class="cat reveal"><div class="ic">🐶</div><h3>Köpek Maması &amp; Ödül</h3><p>Her yaşa uygun mamalar, kemik ve ödüller.</p><a href="https://wa.me/905496544567?text=Merhaba%2C%20k%C3%B6pek%20mamas%C4%B1%20%26%20%C3%B6d%C3%BCl%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a></div><div class="cat reveal"><div class="ic">🦜</div><h3>Kuş Yemi &amp; Kafes</h3><p>Muhabbet, kanarya ve papağan yemleri, kafes ekipmanları.</p><a href="https://wa.me/905496544567?text=Merhaba%2C%20ku%C5%9F%20yemi%20%26%20kafes%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a></div><div class="cat reveal"><div class="ic">🐠</div><h3>Akvaryum &amp; Balık</h3><p>Akvaryum, filtre, yem ve süs balıkları.</p><a href="https://wa.me/905496544567?text=Merhaba%2C%20akvaryum%20%26%20bal%C4%B1k%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a></div><div class="cat reveal"><div class="ic">🧸</div><h3>Aksesuar &amp; Oyuncak</h3><p>Tasma, yatak, taşıma çantası, tırmalama ve oyuncaklar.</p><a href="https://wa.me/905496544567?text=Merhaba%2C%20aksesuar%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a></div><div class="cat reveal"><div class="ic">🧴</div><h3>Bakım &amp; Hijyen</h3><p>Şampuan, pire-kene ürünleri, tüy bakım ve hijyen ürünleri.</p><a href="https://wa.me/905496544567?text=Merhaba%2C%20bak%C4%B1m%20%C3%BCr%C3%BCnleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fiyat sor →</a></div></div>
+  </div>
+</section>
+
+<section id="siparis" style="padding-top:20px">
+  <div class="wrap">
+    <div class="order reveal">
+      <div>
+        <span class="eyebrow" style="color:#fff;opacity:.8">Alo Mama</span>
+        <h2>30 saniyede sipariş verin</h2>
+        <p>Ne lazımsa yazın, mesajınız doğrudan Elada Petshop&#x27;un WhatsApp hattına hazır gelsin. Stok ve fiyat bilgisini hemen dönelim.</p>
+        <ul><li>Hızlı dönüş</li><li>Stok ve fiyat bilgisi</li><li>Mağazadan teslim veya servis</li></ul>
+      </div>
+      <form class="oform" id="oform" autocomplete="on">
+        <label>Dostunuz kim?</label>
+        <div class="pets"><label><input type="radio" name="pet" value="Kedi" checked><span>🐱 Kedi</span></label><label><input type="radio" name="pet" value="Köpek"><span>🐶 Köpek</span></label><label><input type="radio" name="pet" value="Kuş"><span>🦜 Kuş</span></label><label><input type="radio" name="pet" value="Balık"><span>🐠 Balık</span></label></div>
+        <label for="urun">Ne lazım?</label>
+        <div class="row2"><input type="text" id="urun" placeholder="Örn: Yetişkin kedi maması 10 kg" required><input type="number" id="adet" min="1" value="1" aria-label="Adet"></div>
+        <label for="semt">Mahalle / adres <span style="font-weight:600;color:var(--muted)">(isteğe bağlı)</span></label>
+        <input type="text" id="semt" placeholder="Örn: Karşıyaka">
+        <button class="btn btn-wa" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>WhatsApp ile Gönder</button>
+        <p class="note">Mesaj önce sizin ekranınızda açılır, göndermeden düzenleyebilirsiniz.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="galeri"><div class="wrap"><div class="sec-head reveal"><span class="eyebrow">Instagram</span><h2>Mağazamızdan kareler</h2></div><div class="gal reveal"><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><img loading="lazy" src="/elada-petshop/img/ig2.jpg" alt="Elada Petshop fotoğraf"></a><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><img loading="lazy" src="/elada-petshop/img/ig6.jpg" alt="Elada Petshop fotoğraf"></a><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><img loading="lazy" src="/elada-petshop/img/ig7.jpg" alt="Elada Petshop fotoğraf"></a><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><img loading="lazy" src="/elada-petshop/img/ig4.jpg" alt="Elada Petshop fotoğraf"></a><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><img loading="lazy" src="/elada-petshop/img/ig3.jpg" alt="Elada Petshop fotoğraf"></a><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><img loading="lazy" src="/elada-petshop/img/ig8.jpg" alt="Elada Petshop fotoğraf"></a></div><div class="center"><a class="btn btn-p" href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener" title="@eladapetshop35"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>Instagram'da takip et</a></div></div></section>
+
+<section id="yorumlar" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Müşterilerimiz ne diyor?</span><h2>Komşularımızın gözünden</h2></div>
+    <div class="rev reveal">
+      <div class="score"><b>4,8</b><div class="stars">★★★★★</div><p>Google Haritalar'da <strong>87 yorum</strong></p></div>
+      <div class="hl"><div class="reveal"><i>🧑‍🔬</i><h3>Deneyimli ekip</h3><p>Deneyimli personel ve ürün çeşitliliği bir arada.</p></div><div class="reveal"><i>🎀</i><h3>Hep yeni ürünler</h3><p>Sürekli yenilenen aksesuar ve ödül mamaları.</p></div><div class="reveal"><i>😊</i><h3>Gönül rahatlığı</h3><p>İlgili, güler yüzlü bir ekip.</p></div></div>
+    </div>
+    <p class="src">Öne çıkanlar, Google Haritalar'daki herkese açık yorumlardan özetlenmiştir.</p>
+  </div>
+</section>
+
+<section id="iletisim" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Ziyaret edin</span><h2>Bizi kolayca bulun</h2></div>
+    <div class="visit reveal">
+      <div class="info">
+        <h3>🕘 Çalışma saatleri</h3>
+        <table class="hours" id="hours"><tr data-day="Pazartesi"><td>Pazartesi</td><td>09:00–20:05</td></tr><tr data-day="Salı"><td>Salı</td><td>09:00–20:05</td></tr><tr data-day="Çarşamba"><td>Çarşamba</td><td>09:00–20:05</td></tr><tr data-day="Perşembe"><td>Perşembe</td><td>09:00–20:05</td></tr><tr data-day="Cuma"><td>Cuma</td><td>09:00–20:05</td></tr><tr data-day="Cumartesi"><td>Cumartesi</td><td>09:00–20:05</td></tr><tr data-day="Pazar"><td>Pazar</td><td>Kapalı</td></tr></table>
+        <div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Alaybey, Şht. Asım Aksoy Cd. no:39/A, 35000 Karşıyaka/İzmir</span></div>
+        <div class="btns">
+          <a class="btn btn-p btn-sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Elada%20Petshop%20Alaybey%2C%20Alaybey%2C%20%C5%9Eht.%20As%C4%B1m%20Aksoy%20Cd.%20no%3A39/A%2C%2035000%20Kar%C5%9F%C4%B1yaka/%C4%B0zmir" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Yol tarifi al</a>
+          <a class="btn btn-o btn-sm" href="tel:05496544567"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ara</a>
+          <a class="btn btn-o btn-sm" href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>Instagram</a>
+        </div>
+      </div>
+      <div class="map"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Elada Petshop konum" src="https://www.google.com/maps?q=Elada%20Petshop%20Alaybey%2C%20Alaybey%2C%20%C5%9Eht.%20As%C4%B1m%20Aksoy%20Cd.%20no%3A39/A%2C%2035000%20Kar%C5%9F%C4%B1yaka/%C4%B0zmir&amp;output=embed&amp;hl=tr"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2>Maması bitmeden bir mesaj atın</h2>
+      <p>Sipariş, stok ve fiyat için WhatsApp hattımız açık.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" href="https://wa.me/905496544567?text=Merhaba%20Elada%20Petshop%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>WhatsApp'tan yazın</a>
+        <a class="btn btn-o" href="tel:05496544567"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Hemen arayın</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="/elada-petshop/img/logo.jpg" alt="Elada Petshop logo"><span>Elada Petshop</span></a>
+    <span>Alaybey, Şht. Asım Aksoy Cd. no:39/A, 35000 Karşıyaka/İzmir</span>
+    <div class="social"><a href="https://wa.me/905496544567?text=Merhaba%20Elada%20Petshop%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp" style="color:#25D366"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg></a><a href="tel:05496544567" aria-label="Telefon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a><a href="https://instagram.com/eladapetshop35" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a></div>
+    <div class="credit">© <span id="yr">2026</span> Elada Petshop</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/905496544567?text=Merhaba%20Elada%20Petshop%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg></a>
+<div class="mbar">
+  <a href="https://wa.me/905496544567?text=Merhaba%20Elada%20Petshop%2C%20web%20sitenizden%20ula%C5%9F%C4%B1yorum.%20Bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>Sipariş Ver</a>
+  <a href="tel:05496544567"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Ara</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Elada%20Petshop%20Alaybey%2C%20Alaybey%2C%20%C5%9Eht.%20As%C4%B1m%20Aksoy%20Cd.%20no%3A39/A%2C%2035000%20Kar%C5%9F%C4%B1yaka/%C4%B0zmir" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Yol tarifi</a>
+</div>
+
+<script>
+const HOURS = {"Pazar": "Kapalı", "Pazartesi": "09:00–20:05", "Salı": "09:00–20:05", "Çarşamba": "09:00–20:05", "Perşembe": "09:00–20:05", "Cuma": "09:00–20:05", "Cumartesi": "09:00–20:05"};
+const WA = "905496544567", BIZ = "Elada Petshop";
+document.getElementById('yr').textContent = new Date().getFullYear();
+// Live open / closed badge from the weekly hours
+(function(){
+  const days=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+  const now=new Date(), d=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+  const rows=document.querySelectorAll('#hours tr');
+  rows.forEach(r=>{ if(r.dataset.day===days[d]) r.classList.add('today'); });
+  const toM=s=>{const [h,m]=s.split(':').map(Number);return h*60+(m||0)};
+  function ranges(day){ const v=HOURS[day]; if(!v) return null; if(/24 saat/i.test(v)) return [[0,1440]];
+    if(/kapalı/i.test(v)) return []; return v.split(',').map(x=>x.trim().split(/[–-]/)).filter(p=>p.length==2).map(([a,b])=>{let s=toM(a),e=toM(b); if(e<=s) e+=1440; return [s,e]}); }
+  const today=ranges(days[d]), yest=ranges(days[(d+6)%7]);
+  const el=document.getElementById('status'); if(!el||today===null) return;
+  let open=false, until='';
+  for(const [s,e] of today||[]) if(mins>=s&&mins<e){open=true; until=e>=1440?(e-1440):e;}
+  for(const [s,e] of yest||[]) if(e>1440&&mins<e-1440){open=true; until=e-1440;}
+  const fmt=m=>String(Math.floor(m/60)%24).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+  el.querySelector('.dot').classList.add(open?'open':'closed');
+  el.querySelector('span:last-child').textContent = open ? ('Şu an açık · Kapanış '+(until===1440||until===0?'00:00':fmt(until))) : 'Şu an kapalı · WhatsApp\'tan yazabilirsiniz';
+})();
+// Order form -> WhatsApp
+document.getElementById('oform').addEventListener('submit',e=>{
+  e.preventDefault();
+  const pet=(document.querySelector('input[name=pet]:checked')||{}).value||'';
+  const urun=document.getElementById('urun').value.trim(), adet=document.getElementById('adet').value, semt=document.getElementById('semt').value.trim();
+  let msg='Merhaba '+BIZ+' 👋\nSipariş vermek istiyorum:\n';
+  if(pet) msg+='🐾 Dostum: '+pet+'\n';
+  msg+='🛒 Ürün: '+urun+' (x'+adet+')\n';
+  if(semt) msg+='📍 Adres: '+semt+'\n';
+  msg+='Stok ve fiyat bilgisi alabilir miyim?';
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');
+});
+// Reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),2500);
+</script>
+</body>
+</html>
