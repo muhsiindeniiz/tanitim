@@ -12,10 +12,11 @@ Run
 import json, os, re, sys, html, subprocess, urllib.parse, shutil, struct, colorsys, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'tanitim-site')
 DATA = os.path.join(ROOT, 'data')
 CFG = json.load(open(os.path.join(DATA, 'config.json')))
 BASE_URL = CFG['base_url'].rstrip('/')
+OUT = os.path.normpath(os.path.join(ROOT, CFG.get('out_dir', 'tanitim-site')))
+PREFIX = urllib.parse.urlparse(BASE_URL).path.rstrip('/')
 TPL = open(os.path.join(ROOT, 'generator', 'template.html'), encoding='utf-8').read()
 
 ICON_WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zm8.4-18.2C18.1 1.3 15.2.1 12 .1 5.5.1.1 5.4.1 12c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3z"/></svg>'
@@ -190,7 +191,7 @@ def build(biz, maps, igm):
     pal = PALETTES[pick_palette(biz, os.path.join(img, logo_file) if logo_file else None)]
     P, PD, A, SOFT = pal
 
-    url_base = f'/{slug}/img/'
+    url_base = f'{PREFIX}/{slug}/img/'
     logo_tag = (f'<img src="{url_base}{logo_file}" alt="{esc(biz["name"])} logo">' if logo_file else monogram_svg(biz['name'], P, PD))
     logo_src = f'{url_base}{logo_file}' if logo_file else ''
     hero_src = f'{url_base}{hero}' if hero else ''
@@ -301,8 +302,7 @@ def main():
     for biz in leads:
         if only and biz['slug'] not in only: continue
         print(build(biz, maps, igm))
-    # Root: neutral landing (does not list other businesses) + Vercel config
-    open(os.path.join(OUT, 'vercel.json'), 'w').write(json.dumps({'cleanUrls': True, 'trailingSlash': False}, indent=2))
+    # Root: neutral landing (does not list other businesses)
     root = f'''<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>İşletmenize özel web sitesi</title><meta name="robots" content="noindex"><style>body{{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,sans-serif;background:#fffaf5;color:#1d2433;text-align:center;padding:24px}}h1{{font-size:28px;margin:0 0 8px}}p{{color:#5b6475}}</style></head>
 <body><div><h1>İşletmenize özel web siteleri</h1><p>{esc(CFG.get("designer") or "")} · İzmir</p></div></body></html>'''

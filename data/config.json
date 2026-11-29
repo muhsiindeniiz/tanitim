@@ -1,6 +1,7 @@
 {
-  "base_url": "https://tanitim-tanitim-site.vercel.app",
+  "base_url": "https://muhsindeniz.dev/tanitim",
   "designer": "Muhsin Deniz",
   "designer_phone": "",
-  "price": "17.000 TL"
+  "price": "17.000 TL",
+  "out_dir": "../personal-portfolio/public/tanitim"
 }

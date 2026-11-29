@@ -19,7 +19,7 @@ meta = {}
 for slug, h in MAP.items():
     d = ig.get(h)
     if not d: print('MISSING', slug, h); continue
-    out = f'{ROOT}/tanitim-site/{slug}/img'; os.makedirs(out, exist_ok=True)
+    out = f'/Users/dancho/Desktop/personal-portfolio/public/tanitim/{slug}/img'; os.makedirs(out, exist_ok=True)
     items = []
     if d.get('pp'): items.append(('logo.jpg', d['pp'], ''))
     for i, p in enumerate(d.get('posts', [])[:8], 1): items.append((f'ig{i}.jpg', p['s'], p['a']))

@@ -4,7 +4,7 @@
 
 | Dosya / klasör | İçerik |
 |---|---|
-| `tanitim-site/` | **Vercel'e yüklenecek klasör.** 29 petshop, her biri kendi klasöründe (`tanitim-site/karinca-pet/index.html` → `tanitim-site.vercel.app/karinca-pet`) |
+| `../personal-portfolio/public/tanitim/` | **Siteler artık portfolyoda.** 29 petshop, her biri kendi klasöründe → `https://muhsindeniz.dev/tanitim/karinca-pet` |
 | `WHATSAPP_MESAJLARI.md` | Her işletmeye özel hazır mesaj + 2–3 gün sonrası takip mesajı + itirazlara cevaplar. 20 restoran için de mesaj (site linki boş) |
 | `musteri_adaylari.csv` | 49 adayın listesi (Excel/Numbers'da açılır). `whatsapp_linki` sütununa tıklayınca mesaj WhatsApp'ta hazır açılır |
 | `data/petshops.json` | Sitelerdeki tüm yazılar (başlık, slogan, öne çıkanlar…). Değiştirip yeniden üretebilirsiniz |
@@ -12,23 +12,16 @@
 | `data/config.json` | Site adresi, fiyat, imzanız |
 | `generator/` | Siteleri ve mesajları üreten kod |
 
-## Yayınlama (Vercel)
+## Yayınlama
 
-```bash
-cd /Users/dancho/Desktop/petshop/tanitim-site
-vercel --prod
-```
-
-İlk seferde proje adı sorulursa `tanitim-site` yazın. Vercel başka bir adres verirse (ör. `tanitim-site-abc.vercel.app`):
-
-1. `data/config.json` içinde `base_url` değerini yeni adresle değiştirin
-2. Siteleri ve mesajları yeniden üretip tekrar yayınlayın:
+Siteler `personal-portfolio` projesinin `public/tanitim/` klasörüne üretilir ve portfolyoyla birlikte yayınlanır.
 
 ```bash
 cd /Users/dancho/Desktop/petshop && python3 generator/build.py && python3 generator/messages.py
+cd /Users/dancho/Desktop/personal-portfolio && git add public/tanitim next.config.ts && git commit -m "Tanıtım sitelerini güncelle" && git push
 ```
 
-Bu adım önemli: WhatsApp'taki link önizlemesi (işletmenin fotoğrafı + adı) bu adrese göre çalışıyor.
+`/tanitim/<slug>` yönlendirmesi ve `noindex` başlığı `personal-portfolio/next.config.ts` içinde tanımlı. Adres değişirse `data/config.json` içindeki `base_url` değerini güncelleyin.
 
 ## Göndermeden önce
 
